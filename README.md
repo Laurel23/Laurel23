@@ -46,6 +46,6 @@ Here are some of my key projects:
 
 ## ⚡ Fun Fact
 I love turning ideas into **real, working applications** and constantly improving my coding skills. I enjoy collaborating with teams to build projects that make an impact.
-## Hi there 👋
+
 
 
